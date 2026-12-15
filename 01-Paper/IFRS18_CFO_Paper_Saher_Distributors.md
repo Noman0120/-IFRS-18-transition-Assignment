@@ -14,7 +14,7 @@
 
 ### Executive summary
 
-1. **IFRS 18 replaces IAS 1 in Pakistan** for annual reporting periods beginning on or after **1 January 2027**.[^sro] It mainly changes how financial performance is **presented**. Saher's revenue, profit for the year and cash do not change in the restatement below.
+1. **IFRS 18 replaces IAS 1 in Pakistan** for annual reporting periods beginning on or after **1 January 2027**.[^sro] It focuses on how financial performance is **presented** in the statement of profit or loss.[^about] Saher's revenue, profit for the year and cash do not change in the restatement below.
 2. **For Saher's 30 June year end**, the first IFRS 18 annual financial statements are for the **year ending 30 June 2028**. The **year to 30 June 2027 is the restated comparative**,[^c2c3] and that year started on 1 July 2026. The first IFRS 18 headings will appear in the **quarterly report for 30 September 2027**.[^c4c5]
 3. **Operating profit falls from Rs 1,845m to Rs 1,665m.** Rs 180m of bank/T-bill profit and dividends moves to the *investing* category.[^p53] **EBITDA falls from Rs 2,145m to Rs 1,965m**, and **loan covenant headroom falls from Rs 505m to Rs 325m**. Profit for the year is unchanged at Rs 1,060m.
 4. **"Adjusted profit after tax" becomes a management-defined performance measure** that must be disclosed in the audited notes.[^p117] **Operating cash flow rises by Rs 220m** under the amended IAS 7.[^ias7]
@@ -48,7 +48,7 @@ For Saher, all three areas matter:
 - The ICAP recommends accounting standards, and the SECP notifies them under the Companies Act, 2017.[^icap]
 - By **S.R.O. 2444(I)/2025 dated 12 December 2025**, issued under section 510 read with section 225(1) of the Companies Act, 2017, the SECP modified S.R.O. 633(I)/2014. **IAS 1 is replaced by IFRS 18 and IFRS 19** for financial statements of **annual reporting periods beginning on or after 1 January 2027**.[^sro]
 - The proviso allows only unlisted subsidiaries without public accountability to follow IFRS 19.[^sro] Saher is listed on the Pakistan Stock Exchange (brief), so **IFRS 19 is not available to it**.
-- The SRO page provided does not address earlier application in Pakistan. This would need to be confirmed before any early adoption was considered. We do not recommend early adoption.
+- The SRO extract reviewed does not address earlier application in Pakistan. This would need to be confirmed before any early adoption was considered. We do not recommend early adoption.
 
 **How transition works.**
 - IFRS 18 is applied **retrospectively under IAS 8**. An entity need not present the quantitative information in IAS 8 paragraph 28(f).[^c2c3]
@@ -169,7 +169,8 @@ All amounts are Rs million, for the year ended 30 June 2026, from the brief.
 | Dividend income | — | 40 |
 | Share of profit of associate | 75 | 75 |
 | **Profit before financing and income taxes** | — | **1,920** |
-| Interest on borrowings | (410) | (350) |
+| Finance costs | (410) | — |
+| Interest on borrowings | — | (350) |
 | Interest on lease liabilities | — | (60) |
 | **Profit before taxation** | **1,510** | **1,510** |
 | Taxation | (450) | (450) |
@@ -190,7 +191,7 @@ Required by paragraph 83.[^p83]
 |---|---:|---|
 | Depreciation | 280 | Includes vehicle depreciation in distribution costs (brief). The rest of the split is **not given and must be sourced** from the fixed-asset register. |
 | Amortisation (software) | 20 | Administrative expenses (brief) |
-| Employee benefits | 1,150 | Sales staff in distribution and head-office staff in administrative (brief). Amounts per line are **not given and must be sourced** from payroll cost centres. |
+| Employee benefits | 1,150 | Sales staff in distribution and head-office staff in administrative (brief). Cost of sales includes warehouse costs (brief), so some employee costs may also sit there. Amounts per line are **not given and must be sourced** from payroll cost centres. |
 | Inventory write-downs | 45 | Cost of sales (brief) |
 
 Inventory write-downs are not IAS 36 impairments, because IAS 36 does not apply to inventories.[^ias36]
