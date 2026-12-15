@@ -6,7 +6,7 @@
 **Date:** December 2026
 **Classification:** Internal – for decision
 
-> **Case-study notice.** Saher Distributors Limited is a fictional company created for an ICAP assignment. Every Saher figure in this paper is either taken from the assignment brief or calculated arithmetically from those figures, and the working is shown. No other figures have been introduced.
+> **Case-study notice.** Saher Distributors Limited is a fictional company created for an ICAP assignment. Every Saher figure in this paper is taken from the assignment brief (*Graded Assignment 1 · IFRS 18 Transition*, section "The Company: Saher Distributors Limited", pages 5–6 of 18), or calculated arithmetically from those figures, with the working shown. No other figures have been introduced. Information the brief does not give is listed in Appendix A.
 >
 > **How sources are cited.** Each statement about IFRS 18, IAS 7, IAS 33, IAS 34, IAS 8, IAS 36, the SECP or ICAP has a footnote. The footnote gives the paragraph or page and a link you can open. IFRS paragraph numbers refer to the IFRS Foundation's 2026 issued HTML texts. The IFRS Foundation may ask you to sign up for a free account to view them. Statements that are judgements for Saher, not requirements of a standard, are labelled **(judgement)**.
 
@@ -16,8 +16,8 @@
 
 1. **IFRS 18 replaces IAS 1 in Pakistan** for annual reporting periods beginning on or after **1 January 2027**.[^sro] It focuses on how financial performance is **presented** in the statement of profit or loss.[^about] Saher's revenue, profit for the year and cash do not change in the restatement below.
 2. **For Saher's 30 June year end**, the first IFRS 18 annual financial statements are for the **year ending 30 June 2028**. The **year to 30 June 2027 is the restated comparative**,[^c2c3] and that year started on 1 July 2026. The first IFRS 18 headings will appear in the **quarterly report for 30 September 2027**.[^c4c5]
-3. **Operating profit falls from Rs 1,845m to Rs 1,665m.** Rs 180m of bank/T-bill profit and dividends moves to the *investing* category.[^p53] **EBITDA falls from Rs 2,145m to Rs 1,965m**, and **loan covenant headroom falls from Rs 505m to Rs 325m**. Profit for the year is unchanged at Rs 1,060m.
-4. **"Adjusted profit after tax" becomes a management-defined performance measure** that must be disclosed in the audited notes.[^p117] **Operating cash flow rises by Rs 220m** under the amended IAS 7.[^ias7]
+3. **Operating profit falls from Rs 1,845m to Rs 1,665m.** Rs 180m of bank/T-bill profit and dividends moves to the *investing* category.[^p53] **EBITDA falls from Rs 2,145m to Rs 1,965m.** On an accounting-basis sensitivity, **covenant headroom would fall from Rs 505m to Rs 325m**. Whether it actually changes depends on the facility agreement's EBITDA definition, which the brief does not give (Section 6.2). Profit for the year is unchanged at Rs 1,060m.
+4. **"Adjusted profit after tax" is expected to be a management-defined performance measure** that must be disclosed in the audited notes,[^p117] provided the investor briefings that use it are written public communications (Section 6.3).[^b119] **Operating cash flow rises by Rs 220m** under the amended IAS 7.[^ias7]
 
 **Recommendation:** Approve the 12 actions in Section 8 by **March 2027**, so that the comparative year can be captured in the new format.
 
@@ -85,7 +85,14 @@ The year ended 30 June 2026, which is the data in the brief, is **not** itself r
 - **Financing** covers income and expenses on liabilities that arise from transactions involving only the raising of finance.[^p59] It also covers interest on other liabilities that the entity identifies for the purpose of applying other IFRS requirements.[^p61] The IASB's illustrative statement of profit or loss shows "interest expenses on borrowings and lease liabilities" below *profit before financing and income taxes*.[^ie]
 - **Foreign exchange differences** are classified in the same category as the income and expenses from the items that gave rise to them.[^b65]
 
-An entity must assess whether it invests in assets or provides financing to customers as a **main business activity**.[^p49] Saher distributes packaged food and personal care products (brief). We conclude it has **no such specified main business activity (judgement)**.
+An entity must assess whether it invests in assets or provides financing to customers as a **main business activity**.[^p49] The assessment follows paragraph 49 and the application guidance in paragraphs B30–B41.[^b30] It matters because an entity that invests in financial assets as a main business activity may classify some investment and cash-related income as operating.[^b39] We conclude that Saher has **no specified main business activity (judgement)**, based on this evidence from the brief:
+
+- **Business model.** Revenue comes from sales of packaged food and personal care products to retailers and wholesalers.
+- **Relative size.** Treasury and dividend income of 180 is 1.0% of revenue (180 ÷ 18,000), and 9.8% of the current operating profit (180 ÷ 1,845).
+- **How it is reported now.** Saher reports this income within "Other income", not as revenue.
+- **The associate** is a logistics company, held at 30% and equity-accounted. Equity-accounted income is investing regardless.[^p53]
+
+The composition of the investment portfolio and how management reports internally are not given in the brief. Both should be confirmed before the judgement is finalised (Appendix A).
 
 **4.2 Required subtotals.** **Operating profit or loss**, **profit or loss before financing and income taxes**, and **profit or loss** must be presented.[^p69] Operating profit is the total of the operating category,[^p70] and profit before financing and income taxes adds the investing category.[^p71] Additional subtotals may be presented if they help to give a useful structured summary.[^p24]
 
@@ -138,7 +145,7 @@ All amounts are Rs million, for the year ended 30 June 2026, from the brief.
 | Dividends from listed shares | 40 | **Investing** | Income generated by an investing asset[^p53][^p54] |
 | Gain on disposal of delivery vehicles | 30 | Operating | Vehicles are used with other resources, so not investing assets; residual[^p52] **(judgement)** |
 | Scrap sales | 100 | Operating | [^p52] |
-| WPPF and WWF | (70) | Operating | Treated as outside income taxes **(judgement)**; residual[^p52] |
+| WPPF and WWF | (70) | Operating | Outside the income-taxes category **(judgement)**; ICAP guidance describes WWF and WPPF as levies under their respective statutes;[^icapwwf] residual[^p52] |
 | Exchange loss on amounts owed to a foreign supplier | (25) | Operating | Follows the trade payable that gave rise to it[^b65] |
 | Interest on running finance and term loan | (350) | **Financing** | Liabilities that only raise finance[^p59] |
 | Interest on lease liabilities | (60) | **Financing** | Interest on other liabilities[^p61][^ie] |
@@ -147,7 +154,7 @@ All amounts are Rs million, for the year ended 30 June 2026, from the brief.
 
 #### 5.2 Presentation decisions recommended
 
-- **Exchange loss (25) → included in cost of sales (judgement).** It arises on amounts owed for purchases (brief), so it is allocated to the cost-of-sales function.
+- **Exchange loss (25) → included in cost of sales (judgement), subject to evidence.** Paragraph B65 fixes only the category (operating), not the function line.[^b65] The allocation to cost of sales is proposed because the loss arises on amounts owed to a foreign supplier (brief). It should be confirmed against the purchase, inventory and payable records, and against the requirement for a useful structured summary.[^p78][^b80] If the link to inventory purchases cannot be shown, the loss should be presented as a separately labelled operating line by nature.[^b81][^b82]
 - **WPPF and WWF (70) → a separate line, labelled by nature.** These charges cannot be allocated to functions without being arbitrary, so classifying them by nature is required.[^b80] The result is a mixed presentation, which is permitted with clear labels.[^b81][^b82]
 - **Scrap sales and vehicle disposal gain (130) → "Other operating income"**, with both components disclosed in a note,[^p41][^b25] because both are operating items.
 
@@ -193,6 +200,7 @@ Required by paragraph 83.[^p83]
 | Amortisation (software) | 20 | Administrative expenses (brief) |
 | Employee benefits | 1,150 | Sales staff in distribution and head-office staff in administrative (brief). Cost of sales includes warehouse costs (brief), so some employee costs may also sit there. Amounts per line are **not given and must be sourced** from payroll cost centres. |
 | Inventory write-downs | 45 | Cost of sales (brief) |
+| Impairment losses (IAS 36) | — | None shown in the brief. Disclose nil only after checking the impairment schedules (Appendix A). |
 
 Inventory write-downs are not IAS 36 impairments, because IAS 36 does not apply to inventories.[^ias36]
 
@@ -209,6 +217,12 @@ Inventory write-downs are not IAS 36 impairments, because IAS 36 does not apply 
 
 Working: +395 − 135 − 40 = **+220**. Investing cash flows rise by 175 (135 + 40), and financing cash flows fall by 395. Net cash flow does not change.
 
+The cash amounts differ from the amounts in profit or loss:
+- Interest paid is 395, against finance costs of 410, a difference of 15.
+- Interest received is 135, against bank/T-bill profit of 140, a difference of 5.
+
+The brief does not explain these differences. They are presumably accrued interest not yet paid or received at the year end, but this should be confirmed. The +220 is therefore the **reclassification effect** of the amended IAS 7. A full indirect-method reconciliation from operating profit needs working-capital movements, non-cash items and tax paid, none of which the brief gives (Appendix A).
+
 ---
 
 ### 6. Effect on EBITDA, the loan covenant and investor briefings
@@ -224,7 +238,7 @@ Today: operating profit 1,845 + depreciation and amortisation 300 = **2,145** (b
 
 IAS 36 impairments are added back on purpose in Option B. Without the add-back, a future IAS 36 impairment would make Saher's EBITDA differ from the listed subtotal, and EBITDA would become an MPM. The brief shows no IAS 36 impairment for FY2026. Inventory write-downs (45) are outside IAS 36[^ias36] and are **not** added back. We recommend Option B, with a one-off bridge from 2,145 to 1,965 **(judgement)**.
 
-#### 6.2 Loan covenant: EBITDA ≥ 4 × finance costs (brief)
+#### 6.2 Loan covenant: EBITDA ≥ 4 × finance costs (brief) – accounting-basis sensitivity
 
 | | IAS 1 | IFRS 18 (Option B) |
 |---|---:|---:|
@@ -235,12 +249,12 @@ IAS 36 impairments are added back on purpose in Option B. Without the add-back, 
 | **Headroom** | **505** | **325** |
 | EBITDA fall that triggers a breach | 505 ÷ 2,145 = 23.5% | 325 ÷ 1,965 = **16.5%** |
 
-Saher's cash and interest bill are unchanged, but headroom falls by 180, or 36% (180 ÷ 505). How this affects the covenant depends on the facility agreement's definitions, which the brief does not give. **Treasury and Legal should review the agreement and agree a written clarification with the lender before the September 2027 quarterly report (judgement).**
+The table is a **sensitivity, not confirmed covenant headroom**. It assumes the lender tests EBITDA using the figures as reported under IFRS 18. A change in accounting presentation does not by itself change a contractual definition. The agreement may define EBITDA independently, freeze accounting policies at signing, or treat investment income in its own way. On the reported-figures assumption, headroom falls by 180, or 36% (180 ÷ 505), while Saher's cash and interest bill are unchanged. The brief does not give the facility agreement's definitions (Appendix A). **Treasury and Legal should review the agreement and agree a written clarification with the lender before the September 2027 quarterly report (judgement).**
 
 #### 6.3 Investor briefings
 
 - **Operating profit falls** by 9.8% (180 ÷ 1,845). The operating margin falls from 10.3% (1,845 ÷ 18,000) to 9.3% (1,665 ÷ 18,000). This must be explained to analysts in advance **(judgement)**.
-- **Adjusted profit after tax** (profit excluding the vehicle disposal gain, net of tax) is a subtotal used in investor briefings, so it is presumed to be an MPM.[^p117][^p119] The note must reconcile it to profit for the year and show the tax effect of the 30 gain.[^p123] It must also state the method used: statutory rate, pro rata allocation or another method.[^b141]
+- **Adjusted profit after tax** (profit excluding the vehicle disposal gain, net of tax) is a subtotal that Saher reports in investor briefings (brief). It is presumed to be an MPM,[^p117][^p119] **provided** those briefings are public communications. Only written communications count, such as investor presentations and press releases; oral communications, transcripts and social-media posts do not.[^b119] Confidential presentations to a few identifiable investors that are not published are not public communications.[^ificpc] Investor Relations should confirm where each measure appears in written, public material before it is treated as an MPM (Appendix A). The note must reconcile it to profit for the year and show the tax effect of the 30 gain.[^p123] It must also state the method used: statutory rate, pro rata allocation or another method.[^b141]
   - The brief does not give a tax rate, so the final figure depends on the method chosen.
   - *For illustration only*, using Saher's effective rate derived from the brief (450 ÷ 1,510 = 29.8%), the tax effect is 30 × 29.8% = 8.9. Adjusted profit after tax would then be 1,060 − 30 + 8.9 = **1,038.9**.
 - Any **adjusted EPS** must use an IFRS subtotal or an MPM as the numerator, and must be disclosed in the notes.[^ias33]
@@ -252,7 +266,7 @@ Saher's cash and interest bill are unchanged, but headroom falls by 180, or 36% 
 1. Saher has **no specified main business activity**.[^p49]
 2. Whether **T-bills** are cash equivalents or other investing assets. Both are investing in profit or loss.[^p53]
 3. **Function presentation** is retained.[^p78] The exchange loss goes into cost of sales. **WPPF/WWF is presented by nature**, because allocating it would be arbitrary.[^b80]
-4. WPPF/WWF are classified outside the income-taxes category.
+4. WPPF/WWF are classified outside the income-taxes category, consistent with ICAP's description of them as levies.[^icapwwf]
 5. **MPM inventory:** adjusted profit after tax, and EBITDA only if Option A is chosen.[^p117][^p118]
 6. The **materiality thresholds** for splitting "other" items.[^p41][^b25]
 
@@ -263,12 +277,12 @@ Saher's cash and interest bill are unchanged, but headroom falls by 180, or 36% 
 | # | Recommendation | Owner | By |
 |---|---|---|---|
 | 1 | Set up an **IFRS 18 steering group** (Financial Reporting, Treasury, Tax, IT, Investor Relations) reporting to the Audit Committee. | CFO | Jan 2027 |
-| 2 | Track **IFRS Interpretations Committee** discussions on IFRS 18.[^ific] | Head of Financial Reporting | Ongoing |
+| 2 | Track **IFRS Interpretations Committee** decisions on IFRS 18, including the November 2026 decisions on public communications, operating expenses and cash and cash equivalents.[^ific] | Head of Financial Reporting | Ongoing |
 | 3 | Approve a **classification and presentation policy paper** covering Section 7, and agree it with the external auditor. | Head of Financial Reporting | Mar 2027 |
-| 4 | **Re-map the chart of accounts** to the five categories,[^p47] and capture **FY2027 in IFRS 18 format quarter by quarter**, so that the reconciliations can be produced.[^c2c3][^c4c5] | Financial Reporting / IT | Mar 2027 |
+| 4 | **Re-map the chart of accounts** to the five categories.[^p47] **Retrospectively map all FY2027 transactions from 1 July 2026** to the implementation date, then capture data monthly in IFRS 18 format, so that the whole comparative year and each comparative quarter can be reconciled.[^c2c3][^c4c5] | Financial Reporting / IT | Mar 2027 |
 | 5 | **Adopt EBITDA Option B**[^p118] and publish the bridge from 2,145 to 1,965. | CFO / Investor Relations | Before Sep 2027 |
-| 6 | **Review the covenant** definitions and agree a clarification with the lender. | Treasury / Legal | Jun 2027 |
-| 7 | Build the **MPM note** for adjusted profit after tax,[^p122][^p123] choose the tax-effect method,[^b141] and put controls in place. | Financial Reporting / Tax | Jun 2027 |
+| 6 | **Obtain the facility agreement** and review its EBITDA and finance-cost definitions, any accounting-policy or frozen-GAAP clause, and its treatment of investment income. Agree a clarification with the lender if needed. | Treasury / Legal | Mar 2027 |
+| 7 | Confirm which measures appear in **written public communications**.[^b119][^ificpc] Build the **MPM note** for each,[^p122][^p123] choose the tax-effect method,[^b141] and put controls in place. | Financial Reporting / Tax / IR | Jun 2027 |
 | 8 | Replace **"Other income" and "Other expenses"** with descriptive line items.[^p41][^b25] | Financial Reporting | Mar 2027 |
 | 9 | Source the **specified-expenses split** of depreciation and employee benefits by function.[^p83] | Financial Reporting / HR | Mar 2027 |
 | 10 | Prepare the **IAS 7 changes**[^ias7start][^ias7] and explain the Rs 220m operating cash flow uplift. | Financial Reporting | Jun 2027 |
@@ -280,6 +294,22 @@ Saher's cash and interest bill are unchanged, but headroom falls by 180, or 36% 
 ### 9. Conclusion
 
 IFRS 18 leaves Saher's profit for the year and its cash unchanged, but it lowers reported operating profit, EBITDA and covenant headroom. It also brings adjusted profit after tax into the audited notes. The comparative year began on 1 July 2026, and the first IFRS 18 interim headings are due for the quarter to 30 September 2027. Acting this quarter lets Saher manage the change in advance.
+
+---
+
+### Appendix A – Information not in the brief, to be obtained before sign-off
+
+| # | Item | Why it matters | Section |
+|---|---|---|---|
+| 1 | Investment portfolio composition and internal management reporting | Confirms the "no specified main business activity" judgement | 4.1 |
+| 2 | Whether T-bills are cash equivalents or other investments | Affects the cash-flow line, not the profit-or-loss category | 7 |
+| 3 | Purchase, inventory and payable records behind the exchange loss of 25 | Supports allocation to cost of sales | 5.2 |
+| 4 | Split of depreciation (280) and employee benefits (1,150) by function line; any IAS 36 impairment losses | Required for the paragraph 83 note | 5.4 |
+| 5 | Working-capital movements, non-cash items, tax paid; the reasons for the 15 and 5 interest accruals | Needed for the full indirect-method cash-flow reconciliation | 5.5 |
+| 6 | Facility agreement: EBITDA and finance-cost definitions, frozen-GAAP clause | Determines actual covenant headroom | 6.2 |
+| 7 | Where EBITDA and adjusted profit after tax are published (written, public?) | Determines whether each is an MPM | 6.3 |
+| 8 | Tax-effect method for MPM reconciling items | Final adjusted profit after tax figure | 6.3 |
+| 9 | Any SECP position on earlier application | Only relevant if early adoption is reconsidered | 2 |
 
 ---
 
@@ -330,9 +360,13 @@ IFRS 18 leaves Saher's profit for the year and its cash unchanged, but it lowers
 [^ias7start]: IAS 7 (as amended by IFRS 18), paragraphs 18(b) and 20 (indirect method starts from operating profit or loss). <https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias7.html>
 [^ias7]: IAS 7 (as amended), paragraph 34A (interest paid: financing; interest and dividends received: investing). <https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias7.html>
 [^ias7div]: IAS 7 (as amended), paragraph 33A (dividends paid: financing). <https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias7.html>
-[^ias33]: IAS 33 (as amended by IFRS 18), paragraphs 73B–73C. Text viewed in the Australian equivalent AASB 133, which uses the same paragraph numbers: <https://standards.aasb.gov.au/node/5211>. IFRS Foundation summary: <https://www.ifrs.org/issued-standards/list-of-standards/ias-33-earnings-per-share.html>
-[^ias36]: IAS 36 *Impairment of Assets*, paragraph 2(a) (scope excludes inventories). <https://www.icab.org.bd/icabadmin/uploads/ckeditor/7984IAS_36_2017.pdf>
-[^ias8]: IAS 8, paragraph 30, as quoted by the IFRS Foundation in *Changes in this edition* (2025), introductory text above the table of Standards issued but not yet effective. <https://ifrs.org/content/dam/ifrs/shop/bb2025-for-marketing-changesinthisedition.pdf>
-[^ific]: IFRS Foundation, *IFRIC Update*, November 2025 (IFRS 18 agenda items). <https://www.ifrs.org/content/ifrs/home/news-and-events/updates/ifric/2025/ifric-update-november-2025.html>
+[^ias33]: IAS 33 (as amended by IFRS 18), paragraphs 73B–73C. <https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias33.html>
+[^ias36]: IAS 36 *Impairment of Assets*, paragraph 2(a) (scope excludes inventories). <https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias36.html>
+[^ias8]: IAS 8 *Basis of Preparation of Financial Statements*, paragraphs 30–31 (disclosure of new Standards issued but not yet effective). <https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias8.html>
+[^ific]: IFRS Foundation, *IFRIC Update*, November 2026 (IFRS 18 agenda papers 2–9). <https://www.ifrs.org/news-and-events/updates/ifric/2026/ifric-update-november-2026/>
+[^ificpc]: IFRS Foundation, *IFRIC Update*, November 2026, "Management-defined Performance Measures—Public Communications (IFRS 18)", Agenda Paper 9 (agenda decision finalised; the IASB did not object). <https://www.ifrs.org/news-and-events/updates/ifric/2026/ifric-update-november-2026/>
+[^icapwwf]: ICAP, *IAS 12 Application Guidance on Accounting for Minimum Taxes and Final Taxes*, issued with Circular No. 07/2024, 15 May 2024. See section E2, headed "Calculation of levies under respective statutes (such as Workers Welfare Fund and Workers Profits' Participation Fund)". Only the section heading was verified, because the file could not be opened for this paper. <https://www.icap.net.pk/wp-content/uploads/2024/05/IAS-12-Application-Guidance-on-Accounting-for-Minimum-Taxes-and-Final-Taxes.pdf>. Circular number and date as reported in PSX filings, e.g. <https://dps.psx.com.pk/download/document/238241.pdf>
+[^b30]: IFRS 18, paragraph 49 and application guidance paragraphs B30–B41 (assessing specified main business activities), as referenced in the IFRS Interpretations Committee's agenda decision on manufacturer-lessors. <https://www.ifrs.org/projects/work-plan/assessment-of-specified-main-business-activities-for-manufacturer-lessor-ifrs-18/tads-and-cls/>
+[^b39]: IFRS 18, paragraph B39 (income and expenses from cash and cash equivalents are investing unless paragraph 56(a) or (b) applies to an entity with a specified main business activity). <https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ifrs18.html>
 
 *Prepared with AI assistance (Claude) for the ICAP "Agentic AI for Business" assignment. All Saher figures are fictional and come from the assignment brief.*
